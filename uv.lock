@@ -705,13 +705,15 @@ dependencies = [
     { name = "google-adk" },
     { name = "litellm" },
     { name = "python-dotenv" },
+    { name = "requests" },
 ]
 
 [package.metadata]
 requires-dist = [
     { name = "google-adk", specifier = ">=2.4,<3" },
     { name = "litellm", specifier = ">=1.91" },
-    { name = "python-dotenv", specifier = ">=1.2.2" },
+    { name = "python-dotenv", specifier = ">=1.0" },
+    { name = "requests", specifier = ">=2.32" },
 ]
 
 [[package]]
